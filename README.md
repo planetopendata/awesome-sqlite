@@ -130,6 +130,7 @@ Major
 - [DataStation](https://github.com/multiprocessio/datastation) - Easily query, script, and visualize data from every database, file, and API.
 - [DBTool](https://github.com/achi777/db-tool) - Free and open-source desktop client for SQLite and five other engines, with a visual query builder, a schema designer and an editable results grid. Linux, Windows, macOS.
 - [SQLTorrent](https://github.com/bittorrent/sqltorrent) - Sqltorrent is a custom VFS for sqlite which allows applications to query an sqlite database contained within a torrent.
+- **LiteForge** (web: [imgolamrabbani.github.io/liteforge](https://imgolamrabbani.github.io/liteforge/), github: [imgolamrabbani/liteforge](https://github.com/imgolamrabbani/liteforge)) -- Zero-dependency WASM SQLite Studio for VS Code & Remote-SSH with table browser, CSV/JSON importer, inline editing, ERD, and schema diff
 
 
 ## SpatiaLite
