@@ -12,6 +12,7 @@ Desktop
 - [SQLite Expert](http://www.sqliteexpert.com) - note: free personal edition and commercial "professional" edition
 - [SQLiteSpy](https://www.yunqa.de/delphi/apps/sqlitespy/index)
 - [SQLite Administrator](http://sqliteadmin.orbmu2k.de)
+- [SQLite Viewer & Editor for VS Code](https://marketplace.visualstudio.com/items?itemName=puzaricloud.sqlite-viewer-editor) - Open .db/.sqlite files inside VS Code: browse million-row tables, run SQL, view the schema. WASM-based, no native install. Free, Pro optional.
 
 
 <!--
