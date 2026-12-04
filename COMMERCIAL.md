@@ -12,6 +12,7 @@ Desktop
 - [SQLite Expert](http://www.sqliteexpert.com) - note: free personal edition and commercial "professional" edition
 - [SQLiteSpy](https://www.yunqa.de/delphi/apps/sqlitespy/index)
 - [SQLite Administrator](http://sqliteadmin.orbmu2k.de)
+- [Tablewright](https://plugins.jetbrains.com/plugin/36685-tablewright-sqlite-browser) — SQLite browser and editor plugin for JetBrains IDEs (IntelliJ, PyCharm, etc.). 30-day free trial, paid license.
 
 
 <!--
