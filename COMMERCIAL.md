@@ -13,6 +13,9 @@ Desktop
 - [SQLiteSpy](https://www.yunqa.de/delphi/apps/sqlitespy/index)
 - [SQLite Administrator](http://sqliteadmin.orbmu2k.de)
 
+Browser
+- [SQLite WAL physical frame size readback](https://kit.chcbz.net/tools/sqlite-wal-frame-size-readback/) — Free, local calculator for whole physical frame slots and trailing bytes from a measured WAL length and decoded page size; it does not validate WAL frames.
+
 
 <!--
 
