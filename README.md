@@ -158,6 +158,7 @@ _A spatial SQLite extension for vector geodata functionality_
 - **R-Mem** (github: [Adaimade/R-Mem](https://github.com/Adaimade/R-Mem)) -- Lightweight Rust AI memory system using SQLite for both vector storage (cosine similarity) and graph storage. Reimplements mem0's architecture in ~1,748 lines.
 - **BrainDB** (github: [beckfexx/BrainDB](https://github.com/beckfexx/BrainDB)) -- Local-first AI memory and multi-agent orchestrator using SQLite with FTS5 for hybrid search. 110 REST endpoints, 51 MCP tools, knowledge graph, self-learning. TypeScript/Bun.
 - **KubeStellar Console** (github: [kubestellar/console](https://github.com/kubestellar/console)) -- Multi-cluster Kubernetes dashboard using SQLite WASM in a Web Worker for persistent client-side caching. SWR pattern with IndexedDB fallback, keeping structured query performance off the main thread for real-time observability across edge and cloud clusters. Go/TypeScript.
+- **Youtube Advanced Suite** (github: [nicklaunches/youtube-advanced-suite](https://github.com/nicklaunches/youtube-advanced-suite)) -- Local-first YouTube channel analytics that captures your own YouTube Studio data into a SQLite history, with a local dashboard, CSV/JSON/NDJSON export and a read-only MCP server that opens the database read-only. Unofficial, not affiliated with YouTube or Google. TypeScript/Node.js.
 
 ## Misc
 
