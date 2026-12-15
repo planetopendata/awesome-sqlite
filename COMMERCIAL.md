@@ -23,6 +23,8 @@ no longer available ??
 
 ## SQLite Web Services
 
+- **DataSimula** (web: [datasimula.com](https://datasimula.com/), fixture studio: [datasimula.com/fixture-studio](https://datasimula.com/fixture-studio/)) - Free browser-local WebAssembly synthetic data and SQLite/DuckDB/Parquet fixture generator from SQL DDL or 100+ templates (100% client-side, no signup)
+
 - **Airsequel** (web: [airsequel.com](https://airsequel.com)) - SQLite hosting platform with instant GraphQL API, SQLite workbench, spreadsheet UI, and dashboards
 
 
