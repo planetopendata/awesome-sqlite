@@ -45,6 +45,7 @@ Articles
 ## SQLite Derivates
 
 - **sql.js** (github: [sql-js/sql.js](https://github.com/sql-js/sql.js)) -- SQLite compiled to JavaScript (using asm.js) through Emscripten
+- **OneLite** (web: [recursiveai.org/onelite](https://recursiveai.org/onelite/), github: [recursive-ai-oss/onelite-csharp](https://github.com/recursive-ai-oss/onelite-csharp), nuget: [RecursiveAI.OneLite](https://www.nuget.org/packages/RecursiveAI.OneLite)) -- SQLite-compatible embedded SQL database in pure C# that reads and writes SQLite files with no native library; includes an ADO.NET provider, a sqlite3-style shell, FTS3/4/5 and R*Tree
 
 Talks
 
