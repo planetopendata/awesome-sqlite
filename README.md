@@ -185,6 +185,7 @@ _Ready-to-Use (Instant) Database Schemas_
 - **beer.db** (github: [openbeer/schema.sql](https://github.com/openbeer/schema.sql)) - beer, brand, brewery, etc.
 - **Chinook Database** (codeplex: [chinookdatabase](http://chinookdatabase.codeplex.com)), [(chinook.sqlite Download)](http://chinookdatabase.codeplex.com/releases/view/55681) - online music store (artists, albums, genres, playlists, media tracks, customers, invoices, employees) with sample data; inspired by the "classic" Microsoft Northwind database
 - **Northwind.db** (github: [jpwhite3/northwind-SQLite3](https://github.com/jpwhite3/northwind-SQLite3), Swift pkg: [NorthwindSQLite.swift](https://github.com/Lighter-swift/NorthwindSQLite.swift)) - food store (customers, products, orders, employees, suppliers, ...) with sample data; port of the "classic" Microsoft Northwind database
+- **DataSimula CC0 Test Fixtures** (github: [aertas77/datasimula-test-fixtures](https://github.com/aertas77/datasimula-test-fixtures)) - deterministic synthetic invoices + line items (30/90 rows) and 12-hour equipment telemetry schemas with SQLite foreign-key reconciliation and `LAG()` gap-detection queries (CC0)
 
 ## SQLite Web Service (JSON API) Publishers / Containers
 
