@@ -36,6 +36,7 @@ Articles
 - [The Definitive Guide to SQLite (2nd Edition)](http://www.apress.com/9781430232254) - by Mike Owens and Grant Allen; 2010; Apress; 368 pages
 - [Using SQLite](http://shop.oreilly.com/product/9780596521196.do) - by Jay A. Kreibich; 2010, O'Reilly; 530 pages
 - [Getting Started with SQL - A Hands-On Approach for Beginners](http://shop.oreilly.com/product/0636920044994.do) - by Thomas Nield; 2016; O'Reilly; 134 pages -- learn SQL with SQLite and SQLiteStudio
+- [SQL for Everyday Operations](https://www.amazon.com/dp/B0HVYKPH1N) by Julian R Valen. Beginner paperback workbook for building and checking business reports in SQLite, with a [free worked example](https://github.com/jay061735/sql-for-everyday-operations-companion/blob/main/examples/sql-join-double-counting-sqlite.md).
 
 ## SQLite Modules / Extensions
 
