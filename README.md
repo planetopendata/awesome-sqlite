@@ -192,6 +192,7 @@ _Turn your Database into Ready-to-Use (Instant) Online Web Services (JSON APIs) 
 
 - **Datasette** (github: [simonw/datasette](https://github.com/simonw/datasette)) by Simon Willison - an instant JSON API for your SQLite databases
 - **SQLPage** (github: [lovasoa/sqlpage](https://github.com/lovasoa/SQLpage)) - build dynamic websites entirely in SQL on top of SQLite databases
+- **Apito** (github: [apito-io/engine](https://github.com/apito-io/engine)) - open-source backend that generates GraphQL and REST APIs from a schema, with SQLite among its supported databases
 
 ## Meta
 
