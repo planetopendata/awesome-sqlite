@@ -12,6 +12,7 @@ Desktop
 - [SQLite Expert](http://www.sqliteexpert.com) - note: free personal edition and commercial "professional" edition
 - [SQLiteSpy](https://www.yunqa.de/delphi/apps/sqlitespy/index)
 - [SQLite Administrator](http://sqliteadmin.orbmu2k.de)
+- [DbSchema](https://dbschema.com/databases/sqlite/) — Desktop database design tool and SQL client that opens SQLite files and draws them as ER diagrams. Free Community edition and paid Pro edition.
 
 
 <!--
