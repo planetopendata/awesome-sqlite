@@ -119,6 +119,7 @@ and many more
 - **SQLite Hub** ★4 (web: [sqlite-hub](https://oliverjessner.at/sqlite-hub/), github: [oliverjessner/sqlite-hub](https://github.com/oliverjessner/sqlite-hub)) -- a web-based SQLite database browser written in NodeJS
 - **LiteAdmin** (github: [martijndeb/liteadmin](https://github.com/martijndeb/liteadmin)) -- a web-based SQLite administration tool written in dependency free PHP
 - **LibreDB Studio** ★135 (web: [libredb.org](https://libredb.org), github: [libredb/libredb-studio](https://github.com/libredb/libredb-studio)) -- a web-based SQL IDE written in TypeScript, covering SQLite alongside nine other engines
+- **Universal Admin** (web: [universaladmin.dev](https://universaladmin.dev), github: [technoprodev/universal-admin](https://github.com/technoprodev/universal-admin)) -- a web-based database admin tool written in Go, covering SQLite alongside MySQL, PostgreSQL and SQL Server; its WebAssembly build opens a SQLite file in the browser
 
 ### Desktop
 
