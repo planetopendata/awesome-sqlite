@@ -24,6 +24,7 @@ no longer available ??
 ## SQLite Web Services
 
 - **Airsequel** (web: [airsequel.com](https://airsequel.com)) - SQLite hosting platform with instant GraphQL API, SQLite workbench, spreadsheet UI, and dashboards
+- **Served** (web: [served.dev](https://served.dev)) - Hosted SQLite with an HTTP API: create a database, send it SQL, download the file
 
 
 
