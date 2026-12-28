@@ -119,6 +119,7 @@ and many more
 - **SQLite Hub** ★4 (web: [sqlite-hub](https://oliverjessner.at/sqlite-hub/), github: [oliverjessner/sqlite-hub](https://github.com/oliverjessner/sqlite-hub)) -- a web-based SQLite database browser written in NodeJS
 - **LiteAdmin** (github: [martijndeb/liteadmin](https://github.com/martijndeb/liteadmin)) -- a web-based SQLite administration tool written in dependency free PHP
 - **LibreDB Studio** ★135 (web: [libredb.org](https://libredb.org), github: [libredb/libredb-studio](https://github.com/libredb/libredb-studio)) -- a web-based SQL IDE written in TypeScript, covering SQLite alongside nine other engines
+- **mothlight** (web: [k1yr5.github.io/mothlight](https://k1yr5.github.io/mothlight/), github: [k1yr5/mothlight](https://github.com/k1yr5/mothlight)) -- a single-file, zero-dependency, read-only Node.js web UI with SQLite inspection (file/WAL/SHM size, free pages, cached table row counts) alongside live server logs and metrics
 
 ### Desktop
 
