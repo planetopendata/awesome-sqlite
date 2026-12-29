@@ -167,6 +167,7 @@ _A spatial SQLite extension for vector geodata functionality_
 - **HA** (github: [litesql/ha](https://github.com/litesql/ha)) - High Available SQLite cluster
 - **silentdrop** (github: [sravan27/silentdrop](https://github.com/sravan27/silentdrop)) -- zero-dep MIT TypeScript correctness checker for JS implementations of SQLite operators (`upper`/`lower` ASCII vs Unicode fold, `length`/`substr` code-points vs UTF-16 code units, integer overflow). Catches the silent-wrong-row class found shipping eight fixes to PowerSync sync-rules and four other JS DBs.
 - **sqliteproof** (github: [OrbitalKeyAi/sqliteproof](https://github.com/OrbitalKeyAi/sqliteproof)) -- zero-dependency MIT integrity checker that reports damage per **table** rather than per page; `PRAGMA integrity_check` answers with page numbers, this answers with which tables are intact, how many rows are unreadable, and where each damaged table breaks. Opens the database read-only.
+- **QuorumProof SQLite Migration Fault Study** (web: [quorumproof.com](https://quorumproof.com/press/database-cloud-migration-results.md)) -- Public results report from a 100,000-row synthetic SQLite migration rehearsal where all seven fault runs stopped before passing, plus a standalone Python script reproducing the expected final data SHA-256 digest.
 
 ## Schema Documentation Generators
 
