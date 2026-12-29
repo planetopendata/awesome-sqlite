@@ -84,6 +84,10 @@ Java JDBC
 - [SQLite JDBC Driver (sqlite.jar)](http://www.ch-werner.de/javasqlite) - a Java wrapper includes a basic JDBC driver for SQLite; coded by Christian Werner
 - [SQLite JDBC Driver (sqlite-jdbc.jar)](https://github.com/xerial/sqlite-jdbc) - a library for accessing SQLite databases through the JDBC API; coded by Taro L. Saito
 
+PHP
+
+- [MySQL SQLite Bridge](https://github.com/erseco/mysql-sqlite-bridge) - run MySQL queries on SQLite through PDO SQLite, a mysqli-compatible adapter or Doctrine DBAL 2
+
 ## Language Bindings
 
 R Language
