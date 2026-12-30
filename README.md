@@ -119,6 +119,7 @@ and many more
 - **SQLite Hub** ★4 (web: [sqlite-hub](https://oliverjessner.at/sqlite-hub/), github: [oliverjessner/sqlite-hub](https://github.com/oliverjessner/sqlite-hub)) -- a web-based SQLite database browser written in NodeJS
 - **LiteAdmin** (github: [martijndeb/liteadmin](https://github.com/martijndeb/liteadmin)) -- a web-based SQLite administration tool written in dependency free PHP
 - **LibreDB Studio** ★135 (web: [libredb.org](https://libredb.org), github: [libredb/libredb-studio](https://github.com/libredb/libredb-studio)) -- a web-based SQL IDE written in TypeScript, covering SQLite alongside nine other engines
+- **MijaScope** (web: [mijascope.pages.dev](https://mijascope.pages.dev), github: [XJOC/mijhar](https://github.com/XJOC/mijhar)) -- self-hosted web dashboards over SQLite, MySQL, MariaDB and PostgreSQL, with a SQL editor and a table browser; written in Rust, and opens the database read-only
 
 ### Desktop
 
