@@ -29,6 +29,8 @@ no longer available ??
 
 - **IndieStack** (web: [indiestack.fly.dev](https://indiestack.fly.dev)) - A curated directory of indie-built SaaS alternatives powered by SQLite FTS5 full-text search. 100+ tools cataloged.
 - **QueryGlow** (web: [queryglow.com](https://queryglow.com/), demo: [demo.queryglow.com](https://demo.queryglow.com)) - Self-hosted, web-based database GUI with AI SQL generation, EXPLAIN visualizer, and schema-aware autocomplete. Supports PostgreSQL, MySQL, MariaDB, SQLite, CockroachDB, TimescaleDB. $79 one-time.
+- **SDETdojo SQL Sandbox** (web: [sdetdojo.in/sql-sandbox.html](https://sdetdojo.in/sql-sandbox.html)) - Free, zero-login, browser-local SQLite WASM sandbox with 15 graded QA validation challenges (closed-source web app, no backend uploads).
+
 ## Meta
 
 **License**
